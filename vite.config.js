@@ -7,5 +7,5 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   plugins: [react(), 
     tailwindcss(),],
-    base:'/Dashboard_admin/'
+    base:'/Dashboard.com/'
 })
